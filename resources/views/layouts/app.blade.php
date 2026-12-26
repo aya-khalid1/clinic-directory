@@ -4,16 +4,8 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>@yield('title', 'ClinicCare') — Clinic Appointment Directory</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet" />
-    <style>
-        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
-        :root { --bg-app: #f8fafc; --text-primary: #0f172a; }
-        @media (prefers-color-scheme: dark) { :root { --bg-app: #0b1120; --text-primary: #f8fafc; } }
-        body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: var(--bg-app); color: var(--text-primary); margin: 0; }
-        .glass-nav { backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
-        .smooth-transition { transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1); }
-    </style>
+    {{-- CSS and JavaScript built by Vite --}}
+    @vite(['resources/css/app.css', 'resources/js/app.js'])
 </head>
 <body class="min-h-screen flex flex-col selection:bg-sky-500 selection:text-white">
 @php
@@ -89,7 +81,6 @@
         <i class="fas {{ session('status_type') === 'error' ? 'fa-circle-exclamation' : 'fa-circle-check' }} text-lg"></i>
         <span>{{ session('status') }}</span>
     </div>
-    <script>setTimeout(() => document.getElementById('toast')?.remove(), 3500)</script>
 @endif
 </body>
 </html>
