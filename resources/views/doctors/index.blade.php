@@ -11,6 +11,9 @@
                     Filter doctors by specialty, city, or keyword and inspect their weekly schedules
                 </p>
             </div>
+            <a href="{{ route('doctors.create') }}" class="self-start md:self-auto md:ml-auto px-4 py-2 rounded-xl bg-teal-600 hover:bg-teal-700 text-white text-xs font-bold smooth-transition">
+                <i class="fas fa-plus mr-1"></i>Add Doctor
+            </a>
             @if ($hasFilters)
                 <a href="{{ route('doctors.index') }}" class="self-start md:self-auto px-3.5 py-2 rounded-xl bg-slate-200 dark:bg-slate-800 text-xs font-bold text-slate-700 dark:text-slate-200 hover:bg-slate-300 dark:hover:bg-slate-700 smooth-transition">
                     <i class="fas fa-rotate-left mr-1"></i>Reset Filters
