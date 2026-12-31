@@ -43,4 +43,14 @@
             <i class="fas fa-arrow-right"></i>
         </a>
     </div>
+
+    <div class="mt-3 flex items-center justify-end gap-4 text-xs font-bold">
+        <a href="{{ route('doctors.edit', $doctor) }}" class="text-amber-600 hover:underline">Edit</a>
+        <form method="POST" action="{{ route('doctors.destroy', $doctor) }}"
+              onsubmit="return confirm('Delete this doctor? Their schedules and appointments will be deleted too.')">
+            @csrf
+            @method('DELETE')
+            <button type="submit" class="text-rose-600 hover:underline">Delete</button>
+        </form>
+    </div>
 </article>
